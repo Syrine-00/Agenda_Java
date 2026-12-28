@@ -1,4 +1,4 @@
-# 📅 Personal Agenda — JavaFX & Oracle
+# Personal Agenda — JavaFX & Oracle
 
 A desktop agenda application with a weekly calendar view, built with Java 21, JavaFX and Oracle Database 21c XE. Developed as a graded lab for an Advanced Object-Oriented Programming course.
 
